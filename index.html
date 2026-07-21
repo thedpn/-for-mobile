@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>YNB Esports Daily Scrim</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div id="captureArea">
+
+            <h1>YNB ESPORTS</h1>
+            <h2>DAILY SCRIM</h2>
+
+            <div id="leaderboard">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Rank</th>
+                            <th>Team Name</th>
+                            <th>MP</th>
+                            <th>WIN</th>
+                            <th>POS</th>
+                            <th>KILLS</th>
+                            <th>TOTAL</th>
+                            <th>Action</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="tableBody">
+
+                        <!-- Teams will be added automatically -->
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+        <div class="buttons">
+
+            <button id="addTeam">+ Add Team</button>
+
+            <button id="download">📥 Download PNG</button>
+
+            <button id="reset">🗑 Reset</button>
+
+        </div>
+
+    </div>
+
+    <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
